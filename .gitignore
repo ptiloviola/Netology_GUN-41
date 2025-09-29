@@ -2,6 +2,7 @@
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
+#
 .utmp/
 /[Ll]ibrary/
 /[Tt]emp/
@@ -73,6 +74,7 @@ mono_crash.*
 *.unitypackage.meta
 *.app
 
+
 # Crashlytics generated file
 crashlytics-build.properties
 
@@ -97,3 +99,4 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
